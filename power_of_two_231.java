@@ -1,6 +1,6 @@
 
 import java.util.Scanner;
-public class power_of_2 {
+public class power_of_two_231 {
     public static boolean isPowerOfTwo(int n) {
         if (n < 1) {
             return false;
